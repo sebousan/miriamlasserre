@@ -1,7 +1,25 @@
 _merge: deep
 
+# Icons: the Bootstrap Icons names of v1
+icons:
+  set: bootstrap
+
+# Header
+header:
+  expand: lg # same value as $navbar-expand
+
 # Front
-gutter: 30
+gap:
+  desktop: 30 # same value as $grid-gutter-width
+
+# Javascript: only the components the site uses
+bootstrap:
+  collapse: false
+  dropdown: true
+  modal: false
+  offcanvas: true
+carousel: false
+map: false
 
 # Images
 image:
@@ -30,6 +48,14 @@ ebooks:
     desktop: "410x615"
     mobile: "315x473"
     scrollsnap: "240x240"
+
+# Blocks: the default looks of v1
+blocks:
+  _merge: deep
+  quote:
+    ui:
+      grid: medium
+      offset: center
 
 # Admin
 admin:
@@ -104,20 +130,25 @@ admin:
       - quote
       - testimonials
     cta:
-      - cta
+      fields:
+        - cta
     pages:
-      - items:
-          - title
-          - url
-          - image
+      fields:
+        - items:
+            name: pages
+            fields:
+              - title
+              - url
+              - image
 
   # Fields
   fields:
     cta:
-      - surtitle
-      - text
-      - url
-      - is_blank
+      fields:
+        - surtitle
+        - text
+        - url
+        - is_blank
 
   # Shortcodes
   shortcodes:
