@@ -8,10 +8,12 @@ footer[role="contentinfo"]
             align-items: center
         > div
             @include media-breakpoint-up(md)
-                @include make-col(6)
+                @include make-col(3)
+                &:first-child
+                    @include make-col(6)
             @include media-breakpoint-down(md)
-                &:last-child
-                    margin-top: 2rem
+                &:not(:last-child)
+                    margin-bottom: 2rem
 
     .nav
         @include media-breakpoint-down(md)
@@ -32,29 +34,29 @@ footer[role="contentinfo"]
             &:hover
                 text-decoration-color: $footer-color
         .nav
-            @include margin-top(1.25rem)
+            // @include margin-top(1.25rem)
             @include media-breakpoint-up(md)
                 float: right
     
-    .newsletter
-        @include margin-top(1.25rem)
-        @include media-breakpoint-up(md)
-            float: left
-        p
-            align-self: center
-            font-family: $headings-font-family
-            font-size: px2rem(18)
-            font-style: italic
-            padding-right: px2rem(20)
-            text-transform: lowercase
-        .form-label
-            display: none
-        .form-control
-            border: 0
-            padding: 0 px2rem(10)
-        .btn
-            --bs-btn-padding-x: .8rem
-            --bs-btn-padding-y: .8rem
+    // .newsletter
+    //     @include margin-top(1.25rem)
+    //     @include media-breakpoint-up(md)
+    //         float: left
+    //     p
+    //         align-self: center
+    //         font-family: $headings-font-family
+    //         font-size: px2rem(18)
+    //         font-style: italic
+    //         padding-right: px2rem(20)
+    //         text-transform: lowercase
+    //     .form-label
+    //         display: none
+    //     .form-control
+    //         border: 0
+    //         padding: 0 px2rem(10)
+    //     .btn
+    //         --bs-btn-padding-x: .8rem
+    //         --bs-btn-padding-y: .8rem
 
     .bottom
         padding-bottom: px2rem(10)
