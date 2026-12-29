@@ -1,8 +1,8 @@
 {{ $description := false }}
-{{- with .Site.Data.seo.description -}}
+{{- with hugo.Data.seo.description -}}
   {{ $description = . }}
 {{- end -}}
-{{- with index .Site.Data.seo .Site.Language.Lang -}}
+{{- with index hugo.Data.seo .Site.Language.Lang -}}
   {{ $description = .description }}
 {{- end -}}
 {{- with $description -}}

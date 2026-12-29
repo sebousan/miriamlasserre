@@ -1,5 +1,5 @@
 {{ with .}}
-  <section class="block-cta"{{ partial "func/SetAnim" (dict "element" "block") }}>
+  <section class="block block-cta"{{ partial "func/SetAnim" (dict "element" "block") }}>
     <div class="container">
       {{ with .cta }}
         {{- $blank := .blank | default false -}}

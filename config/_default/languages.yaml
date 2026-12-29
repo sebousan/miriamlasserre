@@ -1,6 +1,6 @@
 fr:
-  languageCode: fr
-  languageName: Français
+  locale: fr
+  label: Français
   title: Miriam Lasserre
   weight: 1
   permalinks:
@@ -9,8 +9,8 @@ fr:
     services: /services/:slug/
 
 en:
-  languageCode: en
-  languageName: English
+  locale: en
+  label: English
   title: Miriam Lasserre
   weight: 2
   permalinks:

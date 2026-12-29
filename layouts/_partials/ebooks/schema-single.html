@@ -16,7 +16,7 @@
       "datePublished": {{ . }},
     {{ end }}
 
-    {{ with .Params.description }}
+    {{ with .Description }}
       "description": {{ partial "func/PrepareData" . }},
     {{ end }}
 

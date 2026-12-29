@@ -3,11 +3,6 @@ ebooks:
   title:
     one: Ebook
     other: Ebooks
-newsletter:
-  email: E-mail
-  placeholder: name@email.com
-  submit: OK
-  title: Newsletter
 services:
   book: Book
   related: You might also like
