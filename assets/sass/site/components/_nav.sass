@@ -4,15 +4,17 @@
         font-size: $small-font-size
         letter-spacing: .087em
         text-transform: uppercase
+    // Caret right after the language, aligned with the grid
+    &-language .dropdown > button:not(:first-child)
+        padding: 0 $nav-link-padding-x 0 0
     &-social
         li
             margin-left: px2rem(13)
-        a
+        // :not(.btn) matches the specificity of the theme, which would undo the centering
+        a:not(.btn)
             align-items: center
-            border: 1px solid black
             border-radius: 50%
             display: flex
-            font-size: 1rem
             height: px2rem(44)
             justify-content: center
             padding: px2rem(5)
@@ -20,6 +22,7 @@
             text-decoration: none
             width: px2rem(44)
             &:hover
+                // The theme sets the color through this variable, with a higher specificity
+                --bs-nav-link-hover-color: white
                 background-color: black
-                color: white
                 text-decoration: none
