@@ -60,7 +60,7 @@ En naviguant sur le site www.miriamlasserre.com l’utilisateur accepte égaleme
 
 ## Données personnelles, respect de votre vie privée et de vos libertés
 
-Toute informations recueillie sur le site web www.miriamlasserre.com se font dans le cadre des besoins liés à l’utilisation de notre plateforme, tels que le formulaire de commande ou la demande d’inscription à la Newsletter. Par ailleurs, vous pouvez vous désabonner a la Newsletter à travers de notre site.
+Toute informations recueillie sur le site web www.miriamlasserre.com se font dans le cadre des besoins liés à l’utilisation de notre plateforme, tels que le formulaire de commande.
 
 Miriam Lasserre s’engage à ne céder en aucun cas les informations concernant les utilisateurs du site Internet.
 
